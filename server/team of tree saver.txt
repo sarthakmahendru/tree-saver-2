@@ -1,0 +1,43 @@
+=========================================
+       TEAM OF TREE SAVER — CONTACTS      
+=========================================
+This file stores all form submissions.
+Each entry is human-readable and separated
+by a clear divider for easy review.
+=========================================
+
+-----------------------------------------
+  Submission ID : f0335a7d-8d0f-47a9-bde9-646b5b98c258
+  Date & Time   : 29 May 2026 at 07:42:19 pm IST
+-----------------------------------------
+  Full Name     : avni 
+  Phone Number  : 5411233321
+  Photo         : uploads/12caab6b-d9e8-4ea9-9d90-1e098a487cf4.png
+-----------------------------------------
+
+-----------------------------------------
+  Submission ID : 3d6faab9-9d6d-496e-8343-665fd524e80f
+  Date & Time   : 29 May 2026 at 07:45:26 pm IST
+-----------------------------------------
+  Full Name     : sarthak mahendru
+  Phone Number  : +919411722964
+  Photo         : uploads/8a25f0b4-d119-4173-a992-f37f921877e8.png
+-----------------------------------------
+
+-----------------------------------------
+  Submission ID : 86119b75-5c0d-4286-a7a8-00c5b57882d7
+  Date & Time   : 29 May 2026 at 08:38:24 pm IST
+-----------------------------------------
+  Full Name     : Avni Mahendru
+  Phone Number  : 7017495600
+  Photo         : uploads/349fd812-952c-41bd-9782-6e55e24058c3.png
+-----------------------------------------
+
+-----------------------------------------
+  Submission ID : a48cfc0a-d359-4e38-a439-ee219b24bdc5
+  Date & Time   : 30 May 2026 at 07:55:06 am IST
+-----------------------------------------
+  Full Name     : sarthak mahendru
+  Phone Number  : +919119052706
+  Photo         : uploads/b494ee14-02ab-4faa-ace1-7dbbf460e580.png
+-----------------------------------------

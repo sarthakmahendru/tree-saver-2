@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/tree-saver/static/css/main.8ff57183.css",
+    "main.js": "/tree-saver/static/js/main.52d0632e.js",
+    "index.html": "/tree-saver/index.html",
+    "main.8ff57183.css.map": "/tree-saver/static/css/main.8ff57183.css.map",
+    "main.52d0632e.js.map": "/tree-saver/static/js/main.52d0632e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8ff57183.css",
+    "static/js/main.52d0632e.js"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "save-tree-web-work",
+  "version": "1.0.0",
+  "description": "Save Tree — Full-stack web application",
+  "private": true,
+  "scripts": {
+    "install:all":   "npm install --prefix server && npm install --prefix client",
+    "start:server":  "npm start --prefix server",
+    "start:client":  "npm start --prefix client",
+    "dev":           "npm run start:server & npm run start:client"
+  }
+}
